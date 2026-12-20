@@ -1,0 +1,14 @@
+customtkinter
+SpeechRecognition
+PyAudio
+pyttsx3
+edge-tts
+pygame
+python-docx
+pypdf
+psutil
+send2trash
+anthropic
+deep-translator
+pystray
+pillow
